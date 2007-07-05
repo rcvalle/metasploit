@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/osx/x86/shell_reverse_tcp](https://www.rapid7.com/db/modules/payload/osx/x86/shell_reverse_tcp)  
+  Connect back to attacker and spawn a command shell
 - [payload/osx/x86/shell_find_port](https://www.rapid7.com/db/modules/payload/osx/x86/shell_find_port)  
   Spawn a shell on an established connection
 - [payload/osx/x86/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/osx/x86/shell_bind_tcp)  
