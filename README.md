@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/osx/x86/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/osx/x86/shell_bind_tcp)  
+  Listen for a connection and spawn a command shell
 - [exploit/osx/samba/lsa_transnames_heap](https://www.rapid7.com/db/modules/exploit/osx/samba/lsa_transnames_heap)  
   This module triggers a heap overflow in the LSA RPC service of the Samba daemon. This module uses the szone_free() to overwrite the size() or free() pointer in initial_malloc_zones structure.
 
