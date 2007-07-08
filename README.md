@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/solaris/x86/shell_find_port](https://www.rapid7.com/db/modules/payload/solaris/x86/shell_find_port)  
+  Spawn a shell on an established connection
 - [payload/solaris/x86/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/solaris/x86/shell_bind_tcp)  
   Listen for a connection and spawn a command shell
 - [exploit/solaris/samba/lsa_transnames_heap](https://www.rapid7.com/db/modules/exploit/solaris/samba/lsa_transnames_heap)  
