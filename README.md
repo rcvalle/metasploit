@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/linux/x86/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/linux/x86/shell_bind_tcp)  
+  Listen for a connection and spawn a command shell
 - [payload/bsd/x86/shell_reverse_tcp](https://www.rapid7.com/db/modules/payload/bsd/x86/shell_reverse_tcp)  
   Connect back to attacker and spawn a command shell
 - [payload/bsd/x86/shell_find_port](https://www.rapid7.com/db/modules/payload/bsd/x86/shell_find_port)  
