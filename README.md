@@ -1,5 +1,7 @@
 # Metasploit
 
+- [exploit/linux/misc/ib_pwd_db_aliased](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_pwd_db_aliased)  
+  This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted attach request.
 - [exploit/linux/misc/ib_open_marker_file](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_open_marker_file)  
   This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted attach request.
 - [exploit/linux/misc/ib_jrd8_create_database](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_jrd8_create_database)  
