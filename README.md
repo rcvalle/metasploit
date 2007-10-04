@@ -1,5 +1,7 @@
 # Metasploit
 
+- [auxiliary/scanner/misc/ib_service_mgr_info](https://www.rapid7.com/db/modules/auxiliary/scanner/misc/ib_service_mgr_info)  
+  This module retrieves version of the services manager, version and implementation of the InterBase server from InterBase Services Manager.
 - [exploit/linux/misc/ib_pwd_db_aliased](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_pwd_db_aliased)  
   This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted attach request.
 - [exploit/linux/misc/ib_open_marker_file](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_open_marker_file)  
