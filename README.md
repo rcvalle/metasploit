@@ -1,5 +1,7 @@
 # Metasploit
 
+- [exploit/linux/misc/ib_jrd8_create_database](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_jrd8_create_database)  
+  This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted create request.
 - [exploit/linux/misc/ib_inet_connect](https://www.rapid7.com/db/modules/exploit/linux/misc/ib_inet_connect)  
   This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted service attach request.
 - [payload/linux/x86/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/linux/x86/shell_bind_tcp)  
