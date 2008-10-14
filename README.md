@@ -1,5 +1,7 @@
 # Metasploit
 
+- [exploit/solaris/sunrpc/sadmind_adm_build_path](https://www.rapid7.com/db/modules/exploit/solaris/sunrpc/sadmind_adm_build_path)  
+  This module exploits a buffer overflow vulnerability in adm_build_path() function of Sun Solstice AdminSuite sadmind daemon. The distributed system administration daemon (sadmind) is the daemon used by Solstice AdminSuite applications to perform distributed system administration operations. The sadmind daemon is started automatically by the inetd daemon whenever a request to invoke an operation is received. The sadmind daemon process continues to run for 15 minutes after the last request is completed, unless a different idle-time is specified with the -i command line option. The sadmind daemon may be started independently from the command line, for example, at system boot time. In this case, the -i option has no effect; sadmind continues to run, even if there are no active requests.
 - [exploit/windows/misc/ib_svc_attach](https://www.rapid7.com/db/modules/exploit/windows/misc/ib_svc_attach)  
   This module exploits a stack buffer overflow in Borland InterBase by sending a specially crafted service attach request.
 - [exploit/windows/misc/ib_isc_create_database](https://www.rapid7.com/db/modules/exploit/windows/misc/ib_isc_create_database)  
