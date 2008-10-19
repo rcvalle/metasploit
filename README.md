@@ -1,5 +1,7 @@
 # Metasploit
 
+- [exploit/linux/samba/lsa_transnames_heap](https://www.rapid7.com/db/modules/exploit/linux/samba/lsa_transnames_heap)  
+  This module triggers a heap overflow in the LSA RPC service of the Samba daemon. This module uses the TALLOC chunk overwrite method (credit Ramon and Adriano), which only works with Samba versions 3.0.21-3.0.24. Additionally, this module will not work when the Samba "log level" parameter is higher than "2".
 - [exploit/solaris/sunrpc/sadmind_adm_build_path](https://www.rapid7.com/db/modules/exploit/solaris/sunrpc/sadmind_adm_build_path)  
   This module exploits a buffer overflow vulnerability in adm_build_path() function of Sun Solstice AdminSuite sadmind daemon. The distributed system administration daemon (sadmind) is the daemon used by Solstice AdminSuite applications to perform distributed system administration operations. The sadmind daemon is started automatically by the inetd daemon whenever a request to invoke an operation is received. The sadmind daemon process continues to run for 15 minutes after the last request is completed, unless a different idle-time is specified with the -i command line option. The sadmind daemon may be started independently from the command line, for example, at system boot time. In this case, the -i option has no effect; sadmind continues to run, even if there are no active requests.
 - [exploit/windows/misc/ib_svc_attach](https://www.rapid7.com/db/modules/exploit/windows/misc/ib_svc_attach)  
