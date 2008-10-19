@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/linux/x86/shell_find_port](https://www.rapid7.com/db/modules/payload/linux/x86/shell_find_port)  
+  Spawn a shell on an established connection
 - [exploit/linux/samba/lsa_transnames_heap](https://www.rapid7.com/db/modules/exploit/linux/samba/lsa_transnames_heap)  
   This module triggers a heap overflow in the LSA RPC service of the Samba daemon. This module uses the TALLOC chunk overwrite method (credit Ramon and Adriano), which only works with Samba versions 3.0.21-3.0.24. Additionally, this module will not work when the Samba "log level" parameter is higher than "2".
 - [exploit/solaris/sunrpc/sadmind_adm_build_path](https://www.rapid7.com/db/modules/exploit/solaris/sunrpc/sadmind_adm_build_path)  
