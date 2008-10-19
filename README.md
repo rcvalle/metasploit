@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/linux/x86/shell_reverse_tcp](https://www.rapid7.com/db/modules/payload/linux/x86/shell_reverse_tcp)  
+  Connect back to attacker and spawn a command shell
 - [payload/linux/x86/shell_find_port](https://www.rapid7.com/db/modules/payload/linux/x86/shell_find_port)  
   Spawn a shell on an established connection
 - [exploit/linux/samba/lsa_transnames_heap](https://www.rapid7.com/db/modules/exploit/linux/samba/lsa_transnames_heap)  
