@@ -1,5 +1,7 @@
 # Metasploit
 
+- [payload/aix/ppc/shell_find_port](https://www.rapid7.com/db/modules/payload/aix/ppc/shell_find_port)  
+  Spawn a shell on an established connection
 - [payload/aix/ppc/shell_bind_tcp](https://www.rapid7.com/db/modules/payload/aix/ppc/shell_bind_tcp)  
   Listen for a connection and spawn a command shell
 - [payload/linux/ppc64/shell_reverse_tcp](https://www.rapid7.com/db/modules/payload/linux/ppc64/shell_reverse_tcp)  
