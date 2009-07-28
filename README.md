@@ -1,5 +1,7 @@
 # Metasploit
 
+- [auxiliary/scanner/snmp/aix_version](https://www.rapid7.com/db/modules/auxiliary/scanner/snmp/aix_version)  
+  AIX SNMP scanner auxiliary module.
 - [exploit/aix/rpc_ttdbserverd_realpath](https://www.rapid7.com/db/modules/exploit/aix/rpc_ttdbserverd_realpath)  
   This module exploits a buffer overflow vulnerability in _tt_internal_realpath function of the ToolTalk database server (rpc.ttdbserverd).
 - [payload/aix/ppc/shell_reverse_tcp](https://www.rapid7.com/db/modules/payload/aix/ppc/shell_reverse_tcp)  
