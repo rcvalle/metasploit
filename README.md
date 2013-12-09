@@ -1,5 +1,7 @@
 # Metasploit
 
+- [auxiliary/admin/http/cfme_manageiq_evm_pass_reset](https://www.rapid7.com/db/modules/auxiliary/admin/http/cfme_manageiq_evm_pass_reset)  
+  This module exploits a SQL injection vulnerability in the "explorer" action of "miq_policy" controller of the Red Hat CloudForms Management Engine 5.1 (ManageIQ Enterprise Virtualization Manager 5.0 and earlier) by changing the password of the target account to the specified password.
 - [auxiliary/admin/http/foreman_openstack_satellite_priv_esc](https://www.rapid7.com/db/modules/auxiliary/admin/http/foreman_openstack_satellite_priv_esc)  
   This module exploits a mass assignment vulnerability in the 'create' action of 'users' controller of Foreman and Red Hat OpenStack/Satellite (Foreman 1.2.0-RC1 and earlier) by creating an arbitrary administrator account. For this exploit to work, your account must have 'create_users' permission (e.g., Manager role).
 - [exploit/linux/http/foreman_openstack_satellite_code_exec](https://www.rapid7.com/db/modules/exploit/linux/http/foreman_openstack_satellite_code_exec)  
