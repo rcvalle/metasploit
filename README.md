@@ -1,5 +1,7 @@
 # Metasploit
 
+- [exploit/linux/http/cfme_manageiq_evm_upload_exec](https://www.rapid7.com/db/modules/exploit/linux/http/cfme_manageiq_evm_upload_exec)  
+  This module exploits a path traversal vulnerability in the "linuxpkgs" action of "agent" controller of the Red Hat CloudForms Management Engine 5.1 (ManageIQ Enterprise Virtualization Manager 5.0 and earlier). It uploads a fake controller to the controllers directory of the Rails application with the encoded payload as an action and sends a request to this action to execute the payload. Optionally, it can also upload a routing file containing a route to the action. (Which is not necessary, since the application already contains a general default route.)
 - [auxiliary/admin/http/cfme_manageiq_evm_pass_reset](https://www.rapid7.com/db/modules/auxiliary/admin/http/cfme_manageiq_evm_pass_reset)  
   This module exploits a SQL injection vulnerability in the "explorer" action of "miq_policy" controller of the Red Hat CloudForms Management Engine 5.1 (ManageIQ Enterprise Virtualization Manager 5.0 and earlier) by changing the password of the target account to the specified password.
 - [auxiliary/admin/http/foreman_openstack_satellite_priv_esc](https://www.rapid7.com/db/modules/auxiliary/admin/http/foreman_openstack_satellite_priv_esc)  
