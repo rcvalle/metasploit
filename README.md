@@ -1,5 +1,7 @@
 # Metasploit
 
+- [auxiliary/server/dhclient_bash_env](https://www.rapid7.com/db/modules/auxiliary/server/dhclient_bash_env)  
+  This module exploits the Shellshock vulnerability, a flaw in how the Bash shell handles external environment variables. This module targets dhclient by responding to DHCP requests with a malicious hostname, domainname, and URL which are then passed to the configuration scripts as environment variables, resulting in code execution.
 - [auxiliary/admin/http/katello_satellite_priv_esc](https://www.rapid7.com/db/modules/auxiliary/admin/http/katello_satellite_priv_esc)  
   This module exploits a missing authorization vulnerability in the "update_roles" action of "users" controller of Katello and Red Hat Satellite (Katello 1.5.0-14 and earlier) by changing the specified account to an administrator account.
 - [exploit/linux/http/cfme_manageiq_evm_upload_exec](https://www.rapid7.com/db/modules/exploit/linux/http/cfme_manageiq_evm_upload_exec)  
