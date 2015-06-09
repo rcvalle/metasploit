@@ -1,5 +1,7 @@
 # Metasploit
 
+- [auxiliary/server/jsse_skiptls_mitm_proxy](https://www.rapid7.com/db/modules/auxiliary/server/jsse_skiptls_mitm_proxy)  
+  This module exploits an incomplete internal state distinction in Java Secure Socket Extension (JSSE) by impersonating the server and finishing the handshake before the peers have authenticated themselves and instantiated negotiated security parameters, resulting in a plaintext SSL/TLS session with the client. This plaintext SSL/TLS session is then proxied to the server using a second SSL/TLS session from the proxy to the server (or an alternate fake server) allowing the session to continue normally and plaintext application data transmitted between the peers to be saved. This module requires an active man-in-the-middle attack.
 - [auxiliary/server/dhclient_bash_env](https://www.rapid7.com/db/modules/auxiliary/server/dhclient_bash_env)  
   This module exploits the Shellshock vulnerability, a flaw in how the Bash shell handles external environment variables. This module targets dhclient by responding to DHCP requests with a malicious hostname, domainname, and URL which are then passed to the configuration scripts as environment variables, resulting in code execution.
 - [auxiliary/admin/http/katello_satellite_priv_esc](https://www.rapid7.com/db/modules/auxiliary/admin/http/katello_satellite_priv_esc)  
